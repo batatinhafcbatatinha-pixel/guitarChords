@@ -39,8 +39,8 @@
     return (n) => NUT_X + ((END_X - NUT_X) * raw(n)) / total;
   })();
 
-  // A 1ª corda (mais aguda) fica em cima, como numa tablatura.
-  const stringY = (stringIdx) => TOP + ((BOTTOM - TOP) * (STRINGS - 1 - stringIdx)) / (STRINGS - 1);
+  // Visão de quem toca: a 6ª corda (mi grave) fica em cima e a 1ª (mi agudo) embaixo.
+  const stringY = (stringIdx) => TOP + ((BOTTOM - TOP) * stringIdx) / (STRINGS - 1);
 
   function el(name, attrs = {}, parent) {
     const node = document.createElementNS(SVG_NS, name);
