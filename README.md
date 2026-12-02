@@ -1,5 +1,8 @@
 # 🎸 Identificador de Acordes
 
+**Português (Brasil)** | [English](docs/README.en.md)
+
+
 Aplicação web para identificar acordes de violão/guitarra clicando no braço do instrumento. Funciona offline, sem dependências e sem build.
 
 **[Abrir o app](https://batatinhafcbatatinha-pixel.github.io/guitarChords/)**
